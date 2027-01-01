@@ -9,9 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.18.0",
     "@neondatabase/serverless": "^1.2.2",
     "next": "16.5.1",
+    "openai": "^6.49.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },

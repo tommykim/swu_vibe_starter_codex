@@ -18,9 +18,9 @@ export default function Home() {
             📋 다음 단계
           </h2>
           <div className="grid gap-4 md:grid-cols-2">
-            <Card title="1. CLAUDE.md 작성" highlight>
+            <Card title="1. AGENTS.md 작성" highlight>
               팀의 서비스 아이디어와 개발 규칙을 정의하세요.
-              Claude가 이 파일을 읽고 맥락을 파악합니다.
+              Codex가 이 파일을 읽고 프로젝트 맥락을 파악합니다.
             </Card>
             <Card title="2. 환경 설정">
               <code className="rounded bg-zinc-100 px-2 py-1 text-sm dark:bg-zinc-800">
@@ -38,7 +38,7 @@ export default function Home() {
               <code className="rounded bg-zinc-100 px-2 py-1 text-sm dark:bg-zinc-800">
                 /api/ai
               </code>
-              엔드포인트를 활용해 Claude API를 호출하세요.
+              엔드포인트를 활용해 OpenAI Codex 모델을 호출하세요.
             </Card>
           </div>
         </section>
@@ -51,10 +51,10 @@ export default function Home() {
             <pre>{`team-starter/
 ├── app/
 │   ├── page.tsx          ← 메인 화면 (지금 보고 있는 페이지)
-│   └── api/ai/route.ts   ← AI API 연동 (Claude)
+│   └── api/ai/route.ts   ← AI API 연동 (Codex)
 ├── components/           ← 공통 UI 컴포넌트
 ├── lib/db.ts             ← DB 연결 (Week 6)
-├── CLAUDE.md             ← 팀이 작성할 프로젝트 맥락
+├── AGENTS.md             ← 팀이 작성할 프로젝트 맥락
 └── .env.local            ← 환경변수 (git에 올리지 않음)`}</pre>
           </div>
         </section>
@@ -78,12 +78,12 @@ export default function Home() {
             <li>
               •{" "}
               <a
-                href="https://docs.anthropic.com/claude/docs"
+                href="https://platform.openai.com/docs/guides/text"
                 className="text-blue-600 hover:underline dark:text-blue-400"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Anthropic Claude API 문서
+                OpenAI API 문서
               </a>
             </li>
             <li>

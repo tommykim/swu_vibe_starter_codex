@@ -1,6 +1,6 @@
 # 프로젝트 컨텍스트
 
-이 파일은 Claude가 우리 팀의 프로젝트를 이해하는 데 사용됩니다.
+이 파일은 Codex가 우리 팀의 프로젝트를 이해하는 데 사용됩니다.
 Week 4에 팀원들과 함께 작성하세요.
 
 ## 서비스 한 줄 소개
@@ -15,7 +15,7 @@ Week 4에 팀원들과 함께 작성하세요.
 - **언어**: TypeScript
 - **스타일링**: Tailwind CSS
 - **데이터베이스**: Neon Serverless Postgres (Week 6~)
-- **AI**: Anthropic Claude API
+- **AI**: OpenAI Codex API
 - **배포**: Vercel (Week 8)
 
 ## 폴더 규칙
